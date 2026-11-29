@@ -26,11 +26,11 @@ Explore the dashboards below. Each has its own dedicated README with more detail
 
 [➡️ **View Full Project 1 Details (README)**](/Data_Jobs_v1/README.md)
 
-## 📊 Data Jobs Dashboard 2.0 (V2 - Single-Page Focus
+## 📊 Data Jobs Dashboard 2.0 (V2 - Single-Page Focus)
 
-![Data Jobs Dashboard 2.0](/images/Project2_Page1.png)
+![Data Jobs Dashboard 2.0](/images/Data_Job_Dashboard_v2_page1.png)
 
-[🌐 **View Interactive Dashboard on Power BI Service**](https://lukeb.co/powerbi-project2)
+[🌐 **View Interactive Dashboard on Power BI Service**]
 
 **Key Power BI Skills Utilized (demonstrating progression):**
 * 🎨 Advanced Dashboard Design (Single-Page UX & Optimization)
